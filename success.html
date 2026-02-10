@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Success</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop id="bgVideo">
+<source src="C:\Users\Sakshi\OneDrive\Desktop\saku.html\Documents\Internship\.vscode\Task5\Smart_Fitness_Club.mp4" type="video/mp4">
+</video>
+
+<!-- SUCCESS POPUP -->
+<div id="successPopup" class="popup" style="display:flex;">
+<div class="popupContent">
+<div class="tick"></div>
+<h2>Registration Successfully Submitted</h2>
+</div>
+</div>
+
+<nav>
+<h2>Smart Fitness Club</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+<a href="#">Programs</a>
+<div class="dropdown">
+<a href="#">Gym Training</a><br>
+<a href="#">Yoga</a><br>
+<a href="#">Weight Loss</a><br>
+<a href="#">Cardio</a>
+</div>
+</li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="membership.html">Membership</a></li>
+
+
+<!-- 3 line menu icon -->
+<li class="menuIcon" onclick="toggleMenu()" style="position:relative;">☰
+<div id="iconMenu" class="iconDropdown">
+<a href="registration.html">Registration Form</a>
+</div>
+</li>
+</ul>
+</nav> 
+
+<!-- SMART FITNESS CLUB -->
+<div class="squareBox">
+<h2>Smart Fitness Club</h2>
+
+<img src="founder.jpg" class="founderImg">
+
+<p class="founderCaption">
+Founder: Mr. Rajesh Sharma <br>
+12+ Years Fitness Training Experience
+</p>
+</div>
+
+<!-- PROGRAMS -->
+<div class="programSection">
+<h2>Programs</h2>
+
+<!-- 1 GYM -->
+<h3 style="margin-top:20px;">1. Gym</h3>
+<div class="programImages">
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1599058917765-a780eda07a3e">
+<p>Strength Training</p>
+</div>
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1">
+<p>Modern Equipment</p>
+</div>
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438">
+<p>Personal Coaching</p>
+</div>
+
+</div>
+
+<!-- 2 YOGA -->
+<h3 style="margin-top:40px;">2. Yoga</h3>
+<div class="programImages">
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3">
+<p>Meditation Yoga</p>
+</div>
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0">
+<p>Morning Yoga</p>
+</div>
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a">
+<p>Flexibility Training</p>
+</div>
+
+</div>
+
+<!-- 3 WEIGHT LOSS -->
+<h3 style="margin-top:40px;">3. Weight Loss</h3>
+<div class="programImages">
+
+<div class="programCard">
+<img src="gym7.jpg">
+<p>Fat Burning Workout</p>
+</div>
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773">
+<p>Diet Planning</p>
+</div>
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1517960413843-0aee8e2b3285">
+<p>Trainer Support</p>
+</div>
+
+</div>
+
+<!-- 4 CARDIO -->
+<h3 style="margin-top:40px;">4. Cardio</h3>
+<div class="programImages">
+
+<div class="programCard">
+<img src="cardio1.jpg">
+<p>Treadmill Training</p>
+</div>
+
+<div class="programCard">
+<img src="cardio3.webp">
+<p>Cycling</p>
+</div>
+
+<div class="programCard">
+<img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd">
+<p>HIIT Cardio</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- FITNESS INTRO VIDEO -->
+<div class="videoSection">
+<h2>Welcome to Smart Fitness Club</h2>
+
+<video controls width="800">
+<source src="fitness_video_with_audio.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+</div>
+
+<script>
+
+setTimeout(function(){
+document.getElementById("successPopup").style.display="none";
+},3000);
+</script>
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Membership</title>
+<link rel="stylesheet" href="style.css">
+
+<script>
+function submitMembership(){
+document.getElementById("membershipMsg").innerHTML =
+"Membership Successfully Submitted";
+}
+</script>
+
+</head>
+<body>
+
+    <video autoplay muted loop id="bgVideo">
+<source src="C:\Users\Sakshi\OneDrive\Desktop\saku.html\Documents\Internship\.vscode\Task5\Smart_Fitness_Club.mp4" type="video/mp4">
+</video>
+
+<nav>
+<h2>Smart Fitness Club</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+
+<li>
+<a href="#">Programs</a>
+<div class="dropdown">
+<a href="#">Gym Training</a><br>
+<a href="#">Yoga</a><br>
+<a href="#">Weight Loss</a><br>
+<a href="#">Cardio</a>
+</div>
+</li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="membership.html">Membership</a></li>
+
+
+<!-- 3 line menu icon -->
+<li class="menuIcon" onclick="toggleMenu()" style="position:relative;">☰
+    <div id="iconMenu" class="iconDropdown">
+        <a href="registration.html">Registration Form</a>
+    </div>
+</li>
+
+</ul>
+</nav>
+
+<div class="formBox" style="margin-top:120px;">
+<h2>Membership Form</h2>
+
+<input type="text" placeholder="Full Name">
+<input type="email" placeholder="Email">
+
+<button onclick="submitMembership()">Submit</button>
+
+<div id="membershipMsg" class="successMsg"></div>
+</div>
+
+<script>
+function submitMembership(){
+document.getElementById("membershipMsg").innerHTML =
+"Membership Successfully Submitted";
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>
